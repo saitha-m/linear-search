@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Linear Search</title>
+</head>
+<body>
+    <h2>Linear Search Example</h2>
+
+    <button onclick="linearSearch()">Search</button>
+
+    <p id="result"></p>
+
+    <script>
+        function linearSearch() {
+            let numbers = [10, 20, 30, 40, 50];
+            let target = 30;
+            let result = -1;
+
+            for (let i = 0; i < numbers.length; i++) {
+                if (numbers[i] === target) {
+                    result = i;
+                    break;
+                }
+            }
+
+            if (result !== -1) {
+                document.getElementById("result").innerHTML =
+                    "Element found at index " + result;
+            } else {
+                document.getElementById("result").innerHTML =
+                    "Element not found";
+            }
+        }
+    </script>
+</body>
+</html>
